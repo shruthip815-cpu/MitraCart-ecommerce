@@ -87,16 +87,6 @@ const AppRoutes = () => {
                     }
                         
                     },
-
-          {
-            path: "cart",
-            lazy: async () => {
-                const { default: CartPage } =
-                    await import("../features/cart/ui/pages/cartPage")
-
-                return { Component: CartPage }
-            }
-        }
                 ]
             },
         
