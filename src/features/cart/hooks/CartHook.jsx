@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react'
+import  { useEffect } from 'react'
 import { useDispatch, useSelector } from 'react-redux'
 import { addToCart, decrement, increment, removeItemsFromCart ,removeOneItem} from '../state/cartSlice'
 import { toast } from 'react-toastify'
