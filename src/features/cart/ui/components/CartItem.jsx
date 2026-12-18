@@ -1,7 +1,6 @@
 import React from 'react'
 import {Trash} from 'lucide-react'
 import { useDispatch } from 'react-redux'
-import { decrement, increment, removeItemsFromCart, removeOneItem } from '../../state/cartSlice'
 import { useCart } from '../../hooks/CartHook'
 
 const CartItem = ({cartItem}) => {
@@ -12,7 +11,7 @@ const CartItem = ({cartItem}) => {
    <div className='border border-[#443831] rounded-2xl overflow-hidden bg-[#251E1A]'>
            <div className='p-2 flex gap-2 sm:gap-3'>
              <div className='h-16 w-16 sm:h-20 sm:w-20 shrink-0 flex items-center relative rounded-xl bg-[#F0EFEB]'>
-               <img className='h-[80%] w-full object-contain object-center' src={cartItem?.image} alt=''/>
+               <img className='h-[80%] w-full object-contain object-center' src={cartItem?.image} alt='' loading='lazy'/>
              </div>
            <div className='flex flex-col p-1 sm:p-2 gap-2 min-w-0 flex-1'>
                <div className='min-w-0'>

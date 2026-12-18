@@ -1,6 +1,5 @@
 import React , { useCallback, useEffect } from 'react'
 import { useDispatch, useSelector } from 'react-redux'
-import { store } from '../../../../app/store/store'
 import { setCartItems } from '../../state/cartSlice'
 
 export const CartPersistence = () => {

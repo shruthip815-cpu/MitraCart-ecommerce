@@ -2,16 +2,10 @@ import React, { useEffect } from 'react'
 import {RouterProvider,createBrowserRouter} from 'react-router-dom'
 import PublicProtected from './Protected/PublicProtected'
 import Authlayout from '../app/layouts/Authlayout'
-import LoginPage from '../features/auth/ui/pages/LoginPage'
-import RegisterPage from '../features/auth/ui/pages/RegisterPage'
 import MainProtected from './Protected/MainProtected'
 import Mainlayout from '../app/layouts/Mainlayout'
-import ProductsPage from '../features/products/ui/pages/ProductsPage'
-import AboutPage from '../features/about/ui/pages/AboutPage'
 import { useDispatch } from 'react-redux'
 import { hydrateUserAction } from '../features/auth/state/authAction'
-import HomePage from '../features/home/ui/pages/HomePage'
-import ProductDetail from '../features/products/ui/pages/ProductDetail'
 import { CartProvider } from '../context/CartContext'
 
 
@@ -34,11 +28,19 @@ const AppRoutes = () => {
             children:[
                 {
                     path:"",
-                    element:<LoginPage/>
+                    lazy:async()=>{
+                        const {default:LoginPage}=await import("../features/auth/ui/pages/LoginPage")
+                        return {Component:LoginPage}
+                    }
+                    
                 },
                  {
                     path:"register",
-                    element:<RegisterPage/>
+                    lazy:async()=>{
+                        const {default:RegisterPage}=await import("../features/auth/ui/pages/RegisterPage")
+                        return {Component:RegisterPage}
+                    }
+                    
                 }
             ]
         }
@@ -56,20 +58,45 @@ const AppRoutes = () => {
                 children:[
                     {
                         path:"",
-                        element:<HomePage/>
+                        lazy:async()=>{
+                        const {default:HomePage}=await import("../features/home/ui/pages/HomePage")
+                        return {Component:HomePage}
+                    }
+                        
                     },
                     {
                         path:"products",
-                        element:<ProductsPage/>
+                        lazy:async()=>{
+                            const {default:ProductsPage}=await import("../features/products/ui/pages/ProductsPage")
+                            return {Component:ProductsPage}
+                        }
                     },
                     {
                         path:"about",
-                        element:<AboutPage/>
+                        lazy:async()=>{
+                        const {default:AboutPage}=await import("../features/about/ui/pages/AboutPage")
+                        return {Component:AboutPage}
+                    }
+                       
                     },
                     {
                         path:"product/detail/:id",
-                        element:<ProductDetail/>
+                        lazy:async()=>{
+                        const {default:ProductDetail}=await import("../features/products/ui/pages/ProductDetail")
+                        return {Component:ProductDetail}
                     }
+                        
+                    },
+
+          {
+            path: "cart",
+            lazy: async () => {
+                const { default: CartPage } =
+                    await import("../features/cart/ui/pages/cartPage")
+
+                return { Component: CartPage }
+            }
+        }
                 ]
             },
         

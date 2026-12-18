@@ -21,7 +21,7 @@ const ProductDetail = () => {
         
         <span className='flex flex-wrap gap-2 text-[#91A9BC] font-semibold'> <ArrowLeft onClick={()=>navigate("/main/products")} className='cursor-pointer'/>products/<span className='flex gap-2 text-[#91A9BC] font-semibold'>{data?.category}/</span><span className='flex gap-2 text-[#F0EAE3] font-semibold'>{data?.title}</span></span>
         <div className='w-full aspect-square max-w-[520px] bg-[#F0EFEB] p-2 relative rounded-2xl flex items-center justify-center overflow-hidden '>
-            <img className='h-full w-full max-w-full object-contain object-center transition-transform duration-300 ease-in-out hover:scale-110' src={data?.image} alt=""/>
+            <img className='h-full w-full max-w-full object-contain object-center transition-transform duration-300 ease-in-out hover:scale-110' src={data?.image} alt="" loading='lazy'/>
         </div>
        </div>
        {/* right side of the page */}

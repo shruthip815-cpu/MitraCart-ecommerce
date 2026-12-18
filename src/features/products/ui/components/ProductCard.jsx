@@ -16,7 +16,7 @@ const ProductCard = ({product,navigate}) => {
             <img
                 className='h-40 sm:h-44 md:h-50 w-40 max-w-full object-contain object-center transition-transform duration-300 ease-in-out hover:scale-110'
                 src={product.image}
-                alt=""
+                loading='lazy'
             />
             
             <div className='absolute top-2 left-2 bg-[#91A9BC] rounded-xl px-2 py-1 flex items-center justify-center'>

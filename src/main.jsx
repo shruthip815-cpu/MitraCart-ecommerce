@@ -8,6 +8,8 @@ import {
   QueryClient,
   QueryClientProvider,
 } from '@tanstack/react-query'
+import { ToastContainer } from 'react-toastify'
+import 'react-toastify/dist/ReactToastify.css'
 import { CartPersistence } from './features/cart/ui/components/CartPersistence.jsx'
 
 const queryClient=new QueryClient()
@@ -17,6 +19,20 @@ createRoot(document.getElementById('root')).render(
      <Provider store={store}>
      <CartPersistence/>
         <AppRoutes/>
+        <ToastContainer
+  position="bottom-right"
+  autoClose={2000}
+  theme="dark"
+  toastStyle={{
+    background: '#1B1715',
+    color: '#FFFFFF',
+    border: '1px solid #91A9BC',
+    borderRadius: '12px',
+    minHeight: '45px',
+    padding: '8px 12px',
+    fontSize: '13px'
+  }}
+/>
       </Provider> 
   </QueryClientProvider>
   

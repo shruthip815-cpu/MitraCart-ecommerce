@@ -1,8 +1,7 @@
 import React, { useEffect } from 'react'
 import { useDispatch, useSelector } from 'react-redux'
 import { addToCart, decrement, increment, removeItemsFromCart ,removeOneItem} from '../state/cartSlice'
-import {store} from '../../../app/store/store'
-
+import { toast } from 'react-toastify'
 
 export const useCart = () => {
     let dispatch=useDispatch()
@@ -15,7 +14,7 @@ export const useCart = () => {
     }, [cartItems])
     const addItems=(product)=>{
         dispatch(addToCart(product))
-       
+       toast.success("Added to cart!")
     }
     const removeAllItems=()=>{
         dispatch(removeItemsFromCart())

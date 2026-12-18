@@ -6,7 +6,9 @@ const MainProtected = () => {
     if(!user){
       return <Navigate to={"/"}/>
     }
-    if(isloading) return <h1>loading state...</h1>
+    if(isloading) return(<div className="flex justify-center bg-[#1B1715] items-center min-h-screen">
+      <div className="w-10 h-10 border-4 border-[#91A9BC] border-t-transparent rounded-full animate-spin"></div>
+    </div>)
   return (
     <div >
       <Outlet/>

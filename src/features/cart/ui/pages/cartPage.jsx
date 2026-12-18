@@ -1,18 +1,16 @@
 import React from 'react'
 import {ShoppingBag,ShoppingBasket,ArrowRight,X} from 'lucide-react'
-import {store} from '../../../../app/store/store.jsx'
-import { useDispatch, useSelector } from 'react-redux' 
+import {  useSelector } from 'react-redux' 
 import CartItem from '../components/CartItem.jsx'
-import { removeItemsFromCart } from '../../state/cartSlice.jsx'
 import { useCart } from '../../hooks/CartHook.jsx'
 import { useContext } from 'react'
 import { CartContext } from '../../../../context/CartContext.jsx'
+import { toast } from 'react-toastify'
 
 const CartPage = () => {
  let {cartItems} = useSelector((store)=>store.cart)
  let {removeAllItems,totalBill}=useCart()
  let {setIsCartOpen}=useContext(CartContext)
- let dispatch=useDispatch()
 
   return (
      <div className="fixed inset-0 z-50 flex h-screen w-full">
@@ -53,8 +51,10 @@ const CartPage = () => {
                    <p className='font-bold text-xl'>₹{totalBill()}</p>
                  </div>
                  <div className='flex flex-col relative items-center gap-2'>
-                    <ArrowRight className='absolute right-8 sm:right-16 lg:right-36 bottom-12' color='#1B1715'/>
-                    <button className='bg-[#91A9BC] rounded-xl px-1 py-2 w-full text-[#1B1715] font-bold cursor-pointer hover:bg-[#A7BAC9]'>Checkout</button>
+                    <button onClick={()=>{
+                      toast.success('Order placed successfully! 🎉')
+                      removeAllItems()
+                      }} className='bg-[#91A9BC] rounded-xl px-1 py-2 w-full text-[#1B1715] flex justify-center items-center gap-1 font-bold cursor-pointer hover:bg-[#A7BAC9]'>Checkout<ArrowRight size={20} color='#1B1715'/></button>
                     <button onClick={()=>removeAllItems()} className='text-[#F0EAE3] bg-[#302722] rounded-2xl py-1 w-30 cursor-pointer hover:text-[#91A9BC]'>clear cart</button>
                  </div>
 

@@ -1,8 +1,9 @@
 import React from 'react'
 import {useForm} from "react-hook-form"
 import {useNavigate} from 'react-router-dom'
-import { hydrateUserAction, loginUserAction, logOutUserAction, registerUserAction } from '../state/authAction'
+import { loginUserAction, logOutUserAction, registerUserAction } from '../state/authAction'
 import {useDispatch} from 'react-redux'
+
 export const useAuth = () => {
     let navigate=useNavigate()
     let dispatch=useDispatch()
@@ -20,7 +21,7 @@ export const useAuth = () => {
     }
    
     const logoutUser=async()=>{
-     await dispatch(logOutUserAction())
+        dispatch(logOutUserAction())
       navigate("/")
     }
   return {register,handleSubmit,reset,formState:{errors},navigate,loginFormSubmit,registerFormSubmit,logoutUser}
