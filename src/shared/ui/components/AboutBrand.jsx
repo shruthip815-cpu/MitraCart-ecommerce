@@ -24,7 +24,7 @@ const AboutBrand = ({navigate}) => {
                             Shop Now <ArrowRight size={12}  />
                         </button>
 
-                        <button className='bg-[#302722] border border-[#443831] text-[#F0EAE3] px-3 py-2 rounded-xl cursor-pointer hover:border-[#91A9BC]'>
+                        <button onClick={()=>navigate("/main/products")} className='bg-[#302722] border border-[#443831] text-[#F0EAE3] px-3 py-2 rounded-xl cursor-pointer hover:border-[#91A9BC]'>
                             View All Products
                         </button>
                     </div>
