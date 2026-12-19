@@ -1,5 +1,5 @@
 
-import React, { useContext } from 'react'
+import { useContext } from 'react'
 import {NavLink} from "react-router-dom"
 import {Zap,ShoppingCart,LogOut} from "lucide-react"
 import { useAuth } from '../../../features/auth/hooks/authHooks'
@@ -18,7 +18,7 @@ const NavBar = ({user}) => {
     <div className='bg-[#91A9BC] rounded-xl w-8 h-8 flex items-center justify-center'>
       <Zap className='text-[#1B1715] fill-[#1B1715] w-5 h-4' />
     </div>
-    <p className='text-2xl'>Mitra<span className='text-[#91A9BC]'>Cart</span></p>
+    <p className='text-2xl font-semibold'>Mitra<span className='text-[#91A9BC]'>Cart</span></p>
   </div>
 
   <div className='flex items-center justify-center flex-wrap gap-5 md:gap-8'>

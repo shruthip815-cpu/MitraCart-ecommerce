@@ -5,7 +5,7 @@ const authSlice=createSlice({
     name:"auth",
     initialState:{
         user:null,
-        isloading:false
+        isloading:true
     },
    reducers:{},
    extraReducers:(builder)=>{

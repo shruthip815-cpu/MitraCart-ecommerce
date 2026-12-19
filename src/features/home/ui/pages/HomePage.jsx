@@ -1,5 +1,4 @@
 
-import React from 'react'
 import AboutBrand from '../../../../shared/ui/components/AboutBrand'
 import DashboardCard from '../components/DashboardCard'
 import { useAllProducts } from '../../../products/hooks/ProductHook'

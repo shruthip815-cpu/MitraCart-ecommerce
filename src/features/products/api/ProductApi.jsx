@@ -1,4 +1,4 @@
-import {db} from '../../../config/firebase'
+import {db} from '../../../config/firebaseDB'
 import {collection, doc, getDoc, getDocs} from 'firebase/firestore'
 
 export const getAllProducts = async (search) => {
@@ -24,7 +24,7 @@ export const getOneProduct=async(productId)=>{
 
     return null;
   } catch (error) {
-    console.log(err)
+    console.log(error)
   }
 }
 

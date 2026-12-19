@@ -1,6 +1,6 @@
 
 import { ShoppingCart } from 'lucide-react'
-import React, { useContext } from 'react'
+import  { useContext } from 'react'
 import { useCart } from '../../../cart/hooks/CartHook'
 import {Star} from 'lucide-react'
 import { CartContext } from '../../../../context/CartContext'

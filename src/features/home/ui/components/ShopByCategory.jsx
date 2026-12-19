@@ -1,5 +1,4 @@
 
-import React from 'react'
 import {Shirt,Cap,Laptop,Sofa,CookingPot,Watch,ArrowRight} from 'lucide-react'
 
 const ShopByCategory = ({productsCategory,newData,setCategory,category,navigate}) => {

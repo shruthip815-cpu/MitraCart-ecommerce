@@ -6,12 +6,12 @@ const BrandSection = () => {
 
         <div className='flex gap-4'>
           <div className='bg-[#91A9BC] rounded-xl w-8 p-1 flex items-center justify-center'><Zap className='text-[#1B1715] fill-[#1B1715] w-5 h-4'></Zap></div>
-         <p className='text-2xl text-[#F0EAE3]'>Sky<span className='text-[#91A9BC]'>Mart</span></p>
+         <p className='text-2xl font-semibold text-[#F0EAE3]'>Mitra<span className='text-[#91A9BC]'>Cart</span></p>
        </div>
         <div className='flex flex-col gap-8 sm:gap-10'>
           <div className='flex flex-col gap-5'>
           <p className='text-[#91A9BC]'>WELCOME BACK</p>
-          <h1 className='text-4xl sm:text-5xl font-heading font-bold leading-tight text-[#F0EAE3]'>Shop the future.
+          <h1 className='text-4xl sm:text-5xl font-bold leading-tight text-[#F0EAE3]'>Shop the future.
           <span className='text-[#91A9BC]'>Today.</span></h1>
          <p className='text-[#C5B9AF]'>Thousands of products, lightning-fast delivery, and<br className='hidden sm:block'/> prices that make your wallet happy.</p>
           </div>

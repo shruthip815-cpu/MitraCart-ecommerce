@@ -1,5 +1,5 @@
 
-import React, { useEffect } from 'react'
+import  { useEffect } from 'react'
 import ProductCard from '../components/ProductCard'
 import { useAllProducts } from '../../hooks/ProductHook'
 import Filter from '../components/Filter'

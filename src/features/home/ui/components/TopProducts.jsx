@@ -1,5 +1,5 @@
 import { ArrowRight, ShoppingBag, Star, Zap } from 'lucide-react'
-import React from 'react'
+
 
 const TopProducts = ({newData,setFeatured,navigate,addItems}) => {
    const topRated=[...newData].sort((a,b)=>b.rating-a.rating)

@@ -1,4 +1,4 @@
-import React , { useContext }  from 'react'
+import  { useContext,lazy,Suspense }  from 'react'
 import {useSelector} from 'react-redux'
 import {Outlet} from 'react-router-dom'
 import NavBar from '../../shared/ui/components/NavBar'
@@ -9,9 +9,9 @@ const CartPage = lazy(() =>
 const Mainlayout = () => {
   let {user}= useSelector((state)=>state.auth)
   const { isCartOpen,setIsCartOpen}=useContext(CartContext) 
-  console.log(isCartOpen)
+
   return (
-      <div className='bg-[#1B1715] text-[#F0EAE3] min-h-screen w-full'>
+      <div className='bg-[#1B1715] font-syne text-[#F0EAE3] min-h-screen w-full'>
         <NavBar user={user} />
         <div><Outlet /></div>
          { isCartOpen && ( <Suspense fallback={<p>Loading cart...</p>}>

@@ -1,5 +1,5 @@
 import {createUserWithEmailAndPassword,onAuthStateChanged,signInWithEmailAndPassword, signOut, updateProfile} from "firebase/auth"
-import { auth } from "../../../config/firebase"
+import { auth } from "../../../config/firebaseAuth"
 import { createAsyncThunk } from "@reduxjs/toolkit"
 
 export const  registerUserAction=createAsyncThunk("auth/register",
@@ -33,7 +33,7 @@ export const  loginUserAction=createAsyncThunk("auth/login",
            displayName: res.user.displayName
         }
     } catch (error) {
-        ThunkApi.rejectWithValue(error.message)
+      return  ThunkApi.rejectWithValue(error.message)
     }
 }
 )
@@ -54,7 +54,7 @@ export const  hydrateUserAction=createAsyncThunk("auth/hydrateUser",
         displayName:user.displayName
        }
     } catch (error) {
-        ThunkApi.rejectWithValue("InValid user credentials")
+      return  ThunkApi.rejectWithValue("InValid user credentials")
     }
 }
 )
@@ -65,6 +65,6 @@ export const logOutUserAction=createAsyncThunk("auth/logout",async(_,ThunkApi)=>
         await (signOut(auth))
         return null
     } catch (error) {
-        ThunkApi.rejectWithValue(error.message)
+      return  ThunkApi.rejectWithValue(error.message)
     }
 })

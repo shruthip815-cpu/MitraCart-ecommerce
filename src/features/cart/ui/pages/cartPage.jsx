@@ -1,4 +1,4 @@
-import React from 'react'
+
 import {ShoppingBag,ShoppingBasket,ArrowRight,X} from 'lucide-react'
 import {  useSelector } from 'react-redux' 
 import CartItem from '../components/CartItem.jsx'

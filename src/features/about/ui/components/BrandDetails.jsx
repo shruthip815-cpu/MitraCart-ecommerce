@@ -1,5 +1,4 @@
 
-import React from 'react'
 import {Star,Package,Zap,Users,Truck} from 'lucide-react'
 
 const BrandDetails = () => {

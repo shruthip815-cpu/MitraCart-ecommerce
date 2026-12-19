@@ -1,5 +1,4 @@
 
-import React from 'react'
 import {Truck,Star,ShieldCheck,HeartHandshake} from 'lucide-react'
 
 const OurValues = () => {

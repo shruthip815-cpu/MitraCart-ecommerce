@@ -1,7 +1,13 @@
-
-@import url('https://fonts.googleapis.com/css2?family=Syne:wght@600&display=swap');
 @import 'tailwindcss';
 
+@font-face {
+  font-family: 'Syne';
+  src: url('/fonts/syne-latin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+}
+
 @theme {
-  --font-syne: "Syne", sans-serif;
+  --font-syne: 'Syne', sans-serif;
 }

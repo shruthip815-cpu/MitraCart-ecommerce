@@ -1,4 +1,4 @@
-import React from 'react'
+
 import { ArrowRight,Mail,Lock} from 'lucide-react';
 
 

@@ -1,4 +1,4 @@
-import React from 'react'
+
 import {Trash} from 'lucide-react'
 import { useDispatch } from 'react-redux'
 import { useCart } from '../../hooks/CartHook'

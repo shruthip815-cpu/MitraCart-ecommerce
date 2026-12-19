@@ -1,5 +1,4 @@
 
-import React from 'react'
 import {SearchIcon} from 'lucide-react'
 
 const Filter = ({productsCategory,setCategory,setSearch,setFeatured,category,featured}) => {

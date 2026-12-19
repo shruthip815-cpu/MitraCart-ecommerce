@@ -1,5 +1,4 @@
 
-import React from 'react'
 import {TrendingUp,Star,Package,Tag} from 'lucide-react'
 
 const DashboardCard = ({cartItems,totalBill,productsCategory}) => {

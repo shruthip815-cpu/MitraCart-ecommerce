@@ -1,5 +1,4 @@
 
-import React from 'react'
 import { ArrowRight } from 'lucide-react'
 
 const AboutBrand = ({navigate}) => {
@@ -9,10 +8,10 @@ const AboutBrand = ({navigate}) => {
                 <div className='flex flex-col gap-5'>
                     <p className='text-[#91A9BC] font-thin'>✦ CURATED JUST FOR YOU</p>
 
-                    <p className='text-3xl sm:text-4xl md:text-5xl'>
+                    <h1 className='text-3xl sm:text-4xl md:text-5xl'>
                         WELCOME BACK,<br />
                         <span className='text-[#91A9BC]'>shru!</span>
-                    </p>
+                    </h1>
 
                     <p className='text-[#C5B9AF]'>
                        Explore a world of exciting finds.

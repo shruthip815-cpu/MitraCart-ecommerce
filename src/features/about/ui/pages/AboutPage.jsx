@@ -1,5 +1,4 @@
 
-import React from 'react'
 import BrandDetails from '../components/BrandDetails'
 import OurStory from '../components/OurStory'
 import OurValues from '../components/OurValues'

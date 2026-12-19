@@ -1,5 +1,5 @@
 
-import React, { useContext } from 'react'
+import  { useContext } from 'react'
 import { useAllProducts, useOneProduct } from '../../hooks/ProductHook'
 import { Shield,Truck,RotateCcw,ArrowLeft,ShoppingCart,Star,Check, ArrowRight} from 'lucide-react'
 import { useCart } from '../../../cart/hooks/CartHook'

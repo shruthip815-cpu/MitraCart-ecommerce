@@ -1,5 +1,4 @@
 
-import React from 'react'
 import {Tag,Shield,Zap} from 'lucide-react'
 
 const BenefitsSection = () => {

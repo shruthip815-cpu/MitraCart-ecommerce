@@ -1,4 +1,4 @@
-import React from 'react'
+
 import { ArrowRight,Mail,Lock,User,Zap} from 'lucide-react';
 import {useAuth} from '../../hooks/authHooks';
 
@@ -9,13 +9,13 @@ const RegisterPage = () => {
      <div className='bg-[#1B1715] text-[#F0EAE3] min-h-screen font-syne flex flex-col gap-8 justify-center items-center px-3 sm:px-4 py-8'>
           <div className='flex justify-center gap-2'>
           <div className='bg-[#91A9BC] rounded-xl w-8 p-1 flex items-center justify-center'><Zap className='text-[#1B1715] fill-[#1B1715] w-5 h-4'></Zap></div>
-                <p className='text-2xl text-[#F0EAE3]'>Sky<span className='text-[#91A9BC]'>Mart</span></p>
+                <p className='text-2xl font-semibold text-[#F0EAE3]'>Mitra<span className='text-[#91A9BC]'>Cart</span></p>
               </div>
         <div className='w-full sm:w-[80%] md:w-[60%] lg:w-[50%] max-w-2xl flex'>
           <form onSubmit={handleSubmit(registerFormSubmit)} className='flex flex-col gap-4 p-4 sm:p-6 bg-[#251E1A] w-full border border-[#443831] rounded-2xl'>
         <div className='flex flex-col gap-1'>
           <h1 className='font-semibold text-[#F0EAE3] text-2xl'>Create account</h1>
-          <p className='text-[#C5B9AF]'>Join SkyMart and start shopping</p>
+          <p className='text-[#C5B9AF]'>Join MitraCart and start shopping</p>
         </div>
         <div className='flex flex-col gap-4'>
           <div className='relative'>

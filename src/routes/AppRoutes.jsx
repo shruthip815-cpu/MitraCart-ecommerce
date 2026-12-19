@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react'
+import  { useEffect } from 'react'
 import {RouterProvider,createBrowserRouter} from 'react-router-dom'
 import PublicProtected from './Protected/PublicProtected'
 import Authlayout from '../app/layouts/Authlayout'
@@ -20,6 +20,7 @@ const AppRoutes = () => {
     let router=createBrowserRouter([
     {
        path:"/",
+       hydrateFallbackElement: <p>Loading MitraCart...</p>,
        element:<PublicProtected/>,
        children:[
         {
@@ -48,6 +49,7 @@ const AppRoutes = () => {
     },
     {
         path:"/main",
+        hydrateFallbackElement: <p>Loading MitraCart...</p>,
         element:<MainProtected/>,
         children:[
             {
