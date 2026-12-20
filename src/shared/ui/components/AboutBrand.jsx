@@ -1,7 +1,8 @@
 
 import { ArrowRight } from 'lucide-react'
 
-const AboutBrand = ({navigate}) => {
+const AboutBrand = ({navigate,user}) => {
+    
     return (
         <div className='border border-[#443831] bg-[#251E1A] text-[#F0EAE3] py-8 sm:py-10 px-4 sm:px-8 md:px-14 rounded-3xl font-syne w-full'>
             <div className='flex flex-col sm:flex-row justify-between gap-8'>
@@ -10,7 +11,7 @@ const AboutBrand = ({navigate}) => {
 
                     <h1 className='text-3xl sm:text-4xl md:text-5xl'>
                         WELCOME BACK,<br />
-                        <span className='text-[#91A9BC]'>shru!</span>
+                        <span className='text-[#91A9BC]'>{user.displayName.slice(0, 4)}!</span>
                     </h1>
 
                     <p className='text-[#C5B9AF]'>
